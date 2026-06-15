@@ -31,3 +31,9 @@ C:\Users\User\OneDrive\Documents\dotnet\ServerCampt Batch-3\StackOverflow\StackO
 C:\Users\User\OneDrive\Documents\dotnet\ServerCampt Batch-3\StackOverflow\StackOverflow.Host\obj\Debug\net10.0\StackOverflow.Host.pdb
 C:\Users\User\OneDrive\Documents\dotnet\ServerCampt Batch-3\StackOverflow\StackOverflow.Host\obj\Debug\net10.0\StackOverflow.Host.genruntimeconfig.cache
 C:\Users\User\OneDrive\Documents\dotnet\ServerCampt Batch-3\StackOverflow\StackOverflow.Host\obj\Debug\net10.0\ref\StackOverflow.Host.dll
+C:\Users\User\OneDrive\Documents\dotnet\ServerCampt Batch-3\StackOverflow\StackOverflow.Host\bin\Debug\net10.0\StackOverflow.Application.dll
+C:\Users\User\OneDrive\Documents\dotnet\ServerCampt Batch-3\StackOverflow\StackOverflow.Host\bin\Debug\net10.0\StackOverflow.Domain.dll
+C:\Users\User\OneDrive\Documents\dotnet\ServerCampt Batch-3\StackOverflow\StackOverflow.Host\bin\Debug\net10.0\StackOverflow.Infrastructure.dll
+C:\Users\User\OneDrive\Documents\dotnet\ServerCampt Batch-3\StackOverflow\StackOverflow.Host\bin\Debug\net10.0\StackOverflow.Infrastructure.pdb
+C:\Users\User\OneDrive\Documents\dotnet\ServerCampt Batch-3\StackOverflow\StackOverflow.Host\bin\Debug\net10.0\StackOverflow.Application.pdb
+C:\Users\User\OneDrive\Documents\dotnet\ServerCampt Batch-3\StackOverflow\StackOverflow.Host\bin\Debug\net10.0\StackOverflow.Domain.pdb

@@ -36,6 +36,42 @@
             "related": ".pdb;.xml"
           }
         }
+      },
+      "StackOverflow.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "StackOverflow.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/StackOverflow.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/StackOverflow.Application.dll": {}
+        }
+      },
+      "StackOverflow.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/StackOverflow.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/StackOverflow.Domain.dll": {}
+        }
+      },
+      "StackOverflow.Infrastructure/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "StackOverflow.Application": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/StackOverflow.Infrastructure.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/StackOverflow.Infrastructure.dll": {}
+        }
       }
     }
   },
@@ -75,11 +111,28 @@
         "microsoft.openapi.2.0.0.nupkg.sha512",
         "microsoft.openapi.nuspec"
       ]
+    },
+    "StackOverflow.Application/1.0.0": {
+      "type": "project",
+      "path": "../StackOverflow.Application/StackOverflow.Application.csproj",
+      "msbuildProject": "../StackOverflow.Application/StackOverflow.Application.csproj"
+    },
+    "StackOverflow.Domain/1.0.0": {
+      "type": "project",
+      "path": "../StackOverflow.Domain/StackOverflow.Domain.csproj",
+      "msbuildProject": "../StackOverflow.Domain/StackOverflow.Domain.csproj"
+    },
+    "StackOverflow.Infrastructure/1.0.0": {
+      "type": "project",
+      "path": "../StackOverflow.Infrastructure/StackOverflow.Infrastructure.csproj",
+      "msbuildProject": "../StackOverflow.Infrastructure/StackOverflow.Infrastructure.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net10.0": [
-      "Microsoft.AspNetCore.OpenApi >= 10.0.6"
+      "Microsoft.AspNetCore.OpenApi >= 10.0.6",
+      "StackOverflow.Application >= 1.0.0",
+      "StackOverflow.Infrastructure >= 1.0.0"
     ]
   },
   "packageFolders": {
@@ -106,7 +159,14 @@
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Application\\StackOverflow.Application.csproj": {
+              "projectPath": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Application\\StackOverflow.Application.csproj"
+            },
+            "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Infrastructure\\StackOverflow.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Infrastructure\\StackOverflow.Infrastructure.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
