@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="StackOverflow.Application/StackOverflow.Application.csproj" />
+  <Project Path="StackOverflow.Domain/StackOverflow.Domain.csproj" />
+  <Project Path="StackOverflow.Host/StackOverflow.Host.csproj" />
+  <Project Path="StackOverflow.Infrastructure/StackOverflow.Infrastructure.csproj" />
+</Solution>

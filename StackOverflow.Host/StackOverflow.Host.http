@@ -1,0 +1,6 @@
+@StackOverflow.Host_HostAddress = http://localhost:5018
+
+GET {{StackOverflow.Host_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
