@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Host\\StackOverflow.Host.csproj": {}
+    "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Host\\StackOverflow.Host.csproj": {}
   },
   "projects": {
-    "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Application\\StackOverflow.Application.csproj": {
+    "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Application\\StackOverflow.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Application\\StackOverflow.Application.csproj",
+        "projectUniqueName": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Application\\StackOverflow.Application.csproj",
         "projectName": "StackOverflow.Application",
-        "projectPath": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Application\\StackOverflow.Application.csproj",
-        "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Application\\obj\\",
+        "projectPath": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Application\\StackOverflow.Application.csproj",
+        "packagesPath": "C:\\Users\\mdfer\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Application\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\mdfer\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -26,8 +26,8 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\StackOverflow.Domain.csproj": {
-                "projectPath": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\StackOverflow.Domain.csproj"
+              "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\StackOverflow.Domain.csproj": {
+                "projectPath": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\StackOverflow.Domain.csproj"
               }
             }
           }
@@ -63,7 +63,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -341,17 +341,17 @@
         }
       }
     },
-    "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\StackOverflow.Domain.csproj": {
+    "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\StackOverflow.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\StackOverflow.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\StackOverflow.Domain.csproj",
         "projectName": "StackOverflow.Domain",
-        "projectPath": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\StackOverflow.Domain.csproj",
-        "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\obj\\",
+        "projectPath": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\StackOverflow.Domain.csproj",
+        "packagesPath": "C:\\Users\\mdfer\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\mdfer\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -396,7 +396,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -674,17 +674,17 @@
         }
       }
     },
-    "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Host\\StackOverflow.Host.csproj": {
+    "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Host\\StackOverflow.Host.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Host\\StackOverflow.Host.csproj",
+        "projectUniqueName": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Host\\StackOverflow.Host.csproj",
         "projectName": "StackOverflow.Host",
-        "projectPath": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Host\\StackOverflow.Host.csproj",
-        "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Host\\obj\\",
+        "projectPath": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Host\\StackOverflow.Host.csproj",
+        "packagesPath": "C:\\Users\\mdfer\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Host\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\mdfer\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -696,11 +696,11 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Application\\StackOverflow.Application.csproj": {
-                "projectPath": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Application\\StackOverflow.Application.csproj"
+              "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Application\\StackOverflow.Application.csproj": {
+                "projectPath": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Application\\StackOverflow.Application.csproj"
               },
-              "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Infrastructure\\StackOverflow.Infrastructure.csproj": {
-                "projectPath": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Infrastructure\\StackOverflow.Infrastructure.csproj"
+              "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Infrastructure\\StackOverflow.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Infrastructure\\StackOverflow.Infrastructure.csproj"
               }
             }
           }
@@ -751,7 +751,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
@@ -1169,17 +1169,17 @@
         }
       }
     },
-    "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Infrastructure\\StackOverflow.Infrastructure.csproj": {
+    "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Infrastructure\\StackOverflow.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Infrastructure\\StackOverflow.Infrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Infrastructure\\StackOverflow.Infrastructure.csproj",
         "projectName": "StackOverflow.Infrastructure",
-        "projectPath": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Infrastructure\\StackOverflow.Infrastructure.csproj",
-        "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Infrastructure\\obj\\",
+        "projectPath": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Infrastructure\\StackOverflow.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\mdfer\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\mdfer\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -1191,8 +1191,8 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Application\\StackOverflow.Application.csproj": {
-                "projectPath": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Application\\StackOverflow.Application.csproj"
+              "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Application\\StackOverflow.Application.csproj": {
+                "projectPath": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Application\\StackOverflow.Application.csproj"
               }
             }
           }
@@ -1213,6 +1213,10 @@
         "net10.0": {
           "targetAlias": "net10.0",
           "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[10.0.9, )"
+            },
             "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
               "target": "Package",
               "version": "[10.0.9, )"
@@ -1227,9 +1231,17 @@
               "target": "Package",
               "version": "[10.0.9, )"
             },
+            "Microsoft.IdentityModel.Tokens": {
+              "target": "Package",
+              "version": "[8.19.1, )"
+            },
             "Npgsql.EntityFrameworkCore.PostgreSQL": {
               "target": "Package",
               "version": "[10.0.2, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.19.1, )"
             }
           },
           "imports": [
@@ -1251,7 +1263,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

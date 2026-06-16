@@ -2,7 +2,9 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using StackOverflow.StackOverflow.Application.Interfaces;
 using StackOverflow.StackOverflow.Infrastructure.Identity;
+using StackOverflow.StackOverflow.Infrastructure.Identity.Services;
 using StackOverflow.StackOverflow.Infrastructure.Persistence.Data.DbContext;
 
 namespace StackOverflow.StackOverflow.Infrastructure;
@@ -16,9 +18,11 @@ public static class DependencyInjections
             options.UseNpgsql(configuration.GetConnectionString("DefaultConnection"));
         });
 
-        services.AddIdentity<ApplicaitonUser, IdentityRole<Guid>>()
+        services.AddIdentity<ApplicationUser, IdentityRole<Guid>>()
             .AddEntityFrameworkStores<ApplicationDbContext>()
             .AddDefaultTokenProviders();
+
+        services.AddScoped<IUserService, UserService>();
 
         return services;
     }
