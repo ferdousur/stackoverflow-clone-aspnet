@@ -1,0 +1,28 @@
+using MediatR;
+using Microsoft.AspNetCore.Mvc;
+using StackOverflow.StackOverflow.Application.Features.User.Command.RegisterUser;
+
+namespace StackOverflow.StackOverflow.Host.Controller;
+[ApiController]
+[Route("login")]
+public class AuthController : ControllerBase
+{
+    private readonly IMediator _mediator;
+    public AuthController(IMediator mediator)
+    {
+        _mediator=mediator;
+    }
+
+    [HttpPost]
+    public async Task<IActionResult> LoginAsync([FromBody] LogingUserCommand command)
+    {
+        var result=await _mediator.Send(command);
+
+        if (result.IsError)
+        {
+            return BadRequest(result.Errors);
+        }
+
+        return Ok(result.Value);
+    } 
+}

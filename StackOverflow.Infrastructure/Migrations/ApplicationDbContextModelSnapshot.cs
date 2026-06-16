@@ -331,7 +331,7 @@ namespace StackOverflow.Infrastructure.Migrations
                     b.ToTable("UserProfiles");
                 });
 
-            modelBuilder.Entity("StackOverflow.StackOverflow.Infrastructure.Identity.ApplicaitonUser", b =>
+            modelBuilder.Entity("StackOverflow.StackOverflow.Infrastructure.Identity.ApplicationUser", b =>
                 {
                     b.Property<Guid>("Id")
                         .ValueGeneratedOnAdd()
@@ -407,7 +407,7 @@ namespace StackOverflow.Infrastructure.Migrations
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserClaim<System.Guid>", b =>
                 {
-                    b.HasOne("StackOverflow.StackOverflow.Infrastructure.Identity.ApplicaitonUser", null)
+                    b.HasOne("StackOverflow.StackOverflow.Infrastructure.Identity.ApplicationUser", null)
                         .WithMany()
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -416,7 +416,7 @@ namespace StackOverflow.Infrastructure.Migrations
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserLogin<System.Guid>", b =>
                 {
-                    b.HasOne("StackOverflow.StackOverflow.Infrastructure.Identity.ApplicaitonUser", null)
+                    b.HasOne("StackOverflow.StackOverflow.Infrastructure.Identity.ApplicationUser", null)
                         .WithMany()
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -431,7 +431,7 @@ namespace StackOverflow.Infrastructure.Migrations
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("StackOverflow.StackOverflow.Infrastructure.Identity.ApplicaitonUser", null)
+                    b.HasOne("StackOverflow.StackOverflow.Infrastructure.Identity.ApplicationUser", null)
                         .WithMany()
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -440,7 +440,7 @@ namespace StackOverflow.Infrastructure.Migrations
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserToken<System.Guid>", b =>
                 {
-                    b.HasOne("StackOverflow.StackOverflow.Infrastructure.Identity.ApplicaitonUser", null)
+                    b.HasOne("StackOverflow.StackOverflow.Infrastructure.Identity.ApplicationUser", null)
                         .WithMany()
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -536,7 +536,7 @@ namespace StackOverflow.Infrastructure.Migrations
 
             modelBuilder.Entity("StackOverflow.StackOverflow.Domain.Entities.UserProfile", b =>
                 {
-                    b.HasOne("StackOverflow.StackOverflow.Infrastructure.Identity.ApplicaitonUser", null)
+                    b.HasOne("StackOverflow.StackOverflow.Infrastructure.Identity.ApplicationUser", null)
                         .WithOne()
                         .HasForeignKey("StackOverflow.StackOverflow.Domain.Entities.UserProfile", "ApplicationUserId")
                         .OnDelete(DeleteBehavior.Cascade)

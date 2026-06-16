@@ -5,3 +5,17 @@ sudo docker run -d \
   -e POSTGRES_DB=StackOverflow \
   -p 5432:5432 \
   postgres:latest
+
+
+   dotnet ef migrations add InitialMigration --project StackOverflow.Infrastructure/StackOverflow.Infrastructure.csproj --startup-project StackOverflow.Host/StackOverflow.Host.csproj
+   dotnet ef database update --project StackOverflow.Infrastructure/StackOverflow.Infrastructure.csproj --startup-project StackOverflow.Host/StackOverflow.Host.csproj
+
+
+
+   {
+  "firstName": "Ferdousur",
+  "lastName": "Rahman",
+  "userName": "ferdousur",
+  "email": "ferdousur.info@gmail.com",
+  "password": "Test@1234"
+}

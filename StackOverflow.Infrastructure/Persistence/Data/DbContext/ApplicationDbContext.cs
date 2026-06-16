@@ -6,20 +6,20 @@ using StackOverflow.StackOverflow.Infrastructure.Identity;
 
 namespace StackOverflow.StackOverflow.Infrastructure.Persistence.Data.DbContext;
 
-public class ApplicationDbContext : IdentityDbContext<ApplicaitonUser, IdentityRole<Guid>, Guid>
+public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) 
+        : IdentityDbContext<ApplicationUser, 
+        IdentityRole<Guid>, Guid>(options)
 {
-    public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : base(options) { }
-
     protected override void OnModelCreating(ModelBuilder builder)
     {
         base.OnModelCreating(builder);
 
         //Change identitytablename
-        builder.Entity<ApplicaitonUser>().ToTable("AppUser");
+        builder.Entity<ApplicationUser>().ToTable("AppUser");
 
         //UserTable Relations with IdentityAppUser
         builder.Entity<UserProfile>()
-                .HasOne<ApplicaitonUser>() //jehetu navigation property nai tai generic type
+                .HasOne<ApplicationUser>() //jehetu navigation property nai tai generic type
                 .WithOne()
                 .HasForeignKey<UserProfile>(x => x.ApplicationUserId);
 
@@ -86,11 +86,11 @@ public class ApplicationDbContext : IdentityDbContext<ApplicaitonUser, IdentityR
                 .HasKey(x => new { x.QuestionId, x.TagId });
     }
 
-    public DbSet<Answer> Answers { get; set; }
-    public DbSet<AnswerVote> AnswerVotes { get; set; }
-    public DbSet<Question> Questions { get; set; }
-    public DbSet<QuestionTag> QuestionTags { get; set; }
-    public DbSet<QuestionVote> QuestionVotes { get; set; }
-    public DbSet<Tag> Tags { get; set; }
-    public DbSet<UserProfile> UserProfiles { get; set; }
+    public required DbSet<Answer> Answers { get; set; }
+    public required DbSet<AnswerVote> AnswerVotes { get; set; }
+    public required DbSet<Question> Questions { get; set; }
+    public required DbSet<QuestionTag> QuestionTags { get; set; }
+    public required DbSet<QuestionVote> QuestionVotes { get; set; }
+    public required DbSet<Tag> Tags { get; set; }
+    public required DbSet<UserProfile> UserProfiles { get; set; }
 }
