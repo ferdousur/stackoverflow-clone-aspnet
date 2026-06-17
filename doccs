@@ -19,3 +19,20 @@ sudo docker run -d \
   "email": "ferdousur.info@gmail.com",
   "password": "Test@1234"
 }
+
+{
+  "userName": "ferdousur.info@gmail.com",
+  "password": "Test@1234"
+}
+
+
+{
+  "title": "What is MediatR in ASP.NET Core?",
+  "description": "I want to understand how MediatR works with Clean Architecture. Can someone explain?",
+  "userProfileId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+  "tagsNames": [
+    "c#",
+    "mediatr",
+    "asp.net-core"
+  ]
+}

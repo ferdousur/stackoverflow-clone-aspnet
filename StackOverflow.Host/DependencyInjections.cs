@@ -4,7 +4,7 @@ using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi;
 
-namespace StackOverflow.StackOverflow.Host; 
+namespace StackOverflow.StackOverflow.Host;
 
 public static class DependencyInjections
 {
@@ -13,18 +13,18 @@ public static class DependencyInjections
     {
         services.AddAuthentication(options =>
         {
-            options.DefaultAuthenticateScheme=JwtBearerDefaults.AuthenticationScheme;
-            options.DefaultChallengeScheme=JwtBearerDefaults.AuthenticationScheme;
+            options.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
+            options.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme;
         })
-        .AddJwtBearer(options=>
+        .AddJwtBearer(options =>
         {
-            options.TokenValidationParameters= new TokenValidationParameters
+            options.TokenValidationParameters = new TokenValidationParameters
             {
                 ValidateIssuer = false,
                 ValidateAudience = false,
                 ValidateLifetime = true,
                 ValidateIssuerSigningKey = true,
-                IssuerSigningKey=new SymmetricSecurityKey(
+                IssuerSigningKey = new SymmetricSecurityKey(
                                 Encoding.UTF8.GetBytes(configuration["JwtSettings:SecretKey"]!))
             };
         });
@@ -49,8 +49,7 @@ public static class DependencyInjections
                 [new OpenApiSecuritySchemeReference("Bearer", document)] = [],
             });
         });
-
-
+        services.AddHttpContextAccessor();
         return services;
     }
 }

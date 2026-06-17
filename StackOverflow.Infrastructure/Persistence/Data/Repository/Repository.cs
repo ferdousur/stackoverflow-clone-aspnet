@@ -3,6 +3,7 @@ using StackOverflow.StackOverflow.Application.CommonForPagination;
 using Microsoft.EntityFrameworkCore;
 using StackOverflow.StackOverflow.Application.Interfaces;
 using StackOverflow.StackOverflow.Infrastructure.Extexsion;
+using System.Linq.Expressions;
 
 namespace StackOverflow.StackOverflow.Infrastructure.Persistence.Repository;
 
@@ -57,6 +58,10 @@ public class Repository<T> : IRepository<T> where T : class
         _context.Entry(existingEntity).CurrentValues.SetValues(entity);
 
         return existingEntity;
+    }
+    public async Task<T?> GetByConditionAsync(Expression<Func<T, bool>> predicate)
+    {
+        return await _dbSet.AsNoTracking().FirstOrDefaultAsync(predicate);
     }
 }
 

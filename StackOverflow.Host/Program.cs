@@ -17,10 +17,6 @@ builder.Services.AddApplication();
 var app = builder.Build();
 
 
-app.UseAuthentication();
-
-app.UseAuthentication(); 
-
 app.MapControllers();
 
 if (app.Environment.IsDevelopment())
@@ -29,6 +25,9 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUI();
     app.MapOpenApi();
 }
+
+app.UseAuthentication();
+app.UseAuthorization();
 
 using var scope = app.Services.CreateScope();
 var roleManager = scope.ServiceProvider.GetRequiredService<RoleManager<IdentityRole<Guid>>>();

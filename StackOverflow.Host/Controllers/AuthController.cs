@@ -3,20 +3,21 @@ using Microsoft.AspNetCore.Mvc;
 using StackOverflow.StackOverflow.Application.Features.User.Command.RegisterUser;
 
 namespace StackOverflow.StackOverflow.Host.Controller;
+
 [ApiController]
-[Route("login")]
+[Route("api/[controller]")]
 public class AuthController : ControllerBase
 {
     private readonly IMediator _mediator;
     public AuthController(IMediator mediator)
     {
-        _mediator=mediator;
+        _mediator = mediator;
     }
 
     [HttpPost]
     public async Task<IActionResult> LoginAsync([FromBody] LogingUserCommand command)
     {
-        var result=await _mediator.Send(command);
+        var result = await _mediator.Send(command);
 
         if (result.IsError)
         {
@@ -24,5 +25,5 @@ public class AuthController : ControllerBase
         }
 
         return Ok(result.Value);
-    } 
+    }
 }

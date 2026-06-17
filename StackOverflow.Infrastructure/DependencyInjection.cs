@@ -6,6 +6,7 @@ using StackOverflow.StackOverflow.Application.Interfaces;
 using StackOverflow.StackOverflow.Infrastructure.Identity;
 using StackOverflow.StackOverflow.Infrastructure.Identity.Services;
 using StackOverflow.StackOverflow.Infrastructure.Persistence.Data.DbContext;
+using StackOverflow.StackOverflow.Infrastructure.Persistence.Repository;
 
 namespace StackOverflow.StackOverflow.Infrastructure;
 
@@ -23,6 +24,7 @@ public static class DependencyInjections
             .AddDefaultTokenProviders();
 
         services.AddScoped<IUserService, UserService>();
+        services.AddScoped(typeof(IRepository<>), typeof(Repository<>));
 
         return services;
     }

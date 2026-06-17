@@ -3,20 +3,21 @@ using Microsoft.AspNetCore.Mvc;
 using StackOverflow.StackOverflow.Application.Features.User.Command.RegisterUser;
 
 namespace StackOverflow.StackOverflow.Host.Controller;
+
 [ApiController]
-[Route("register")]
+[Route("api/[controller]")]
 public class RegisterController : ControllerBase
 {
     private readonly IMediator _mediator;
     public RegisterController(IMediator mediator)
     {
-        _mediator=mediator;
+        _mediator = mediator;
     }
 
     [HttpPost]
     public async Task<IActionResult> RegisterAsync([FromBody] RegisterUserCommand command)
     {
-        var result=await _mediator.Send(command);
+        var result = await _mediator.Send(command);
 
         if (result.IsError)
         {
@@ -24,5 +25,5 @@ public class RegisterController : ControllerBase
         }
 
         return Ok(result.Value);
-    } 
+    }
 }
