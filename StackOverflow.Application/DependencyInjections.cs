@@ -1,8 +1,12 @@
-
-using Microsoft.Extensions.DependencyInjection;
-using StackOverflow.StackOverflow.Application.Features.Answers.PostAnswer.Command.CreateAnswerCommands;
 using StackOverflow.StackOverflow.Application.Features.Questions.PostQuestion.Command.CreateQuestionCommand;
+using StackOverflow.StackOverflow.Application.Features.Answers.AcceptedAnswer.Command;
+using StackOverflow.StackOverflow.Application.Features.Answers.PostAnswer.Command;
 using StackOverflow.StackOverflow.Application.Interfaces;
+using Microsoft.Extensions.DependencyInjection;
+using StackOverflow.StackOverflow.Application.Features.Answers.AnswerVotes.Command;
+using StackOverflow.StackOverflow.Application.Features.Answers.AnswerVotes.Command.AnswerUpVote;
+using StackOverflow.StackOverflow.Application.Features.Questions.QuestionVotes.Command;
+
 
 namespace StackOverflow.StackOverflow.Application;
 
@@ -15,10 +19,16 @@ public static class DependencyInjections
             cfg.RegisterServicesFromAssembly(typeof(IUserService).Assembly);
             cfg.RegisterServicesFromAssembly(typeof(CreateQuestionCommand).Assembly);
             cfg.RegisterServicesFromAssembly(typeof(CreateAnswerCommand).Assembly);
+            cfg.RegisterServicesFromAssembly(typeof(AnswerAcceptedCommand).Assembly);
+            cfg.RegisterServicesFromAssembly(typeof(AnswerUpVoteCommand).Assembly);
+            cfg.RegisterServicesFromAssembly(typeof(AnswerDownVoteCommand).Assembly);
+            cfg.RegisterServicesFromAssembly(typeof(QuestionUpVoteCommand).Assembly);
+            cfg.RegisterServicesFromAssembly(typeof(QuestionDownVoteCommand).Assembly);
+
+
+
 
         });
-
-
         return services;
     }
 }

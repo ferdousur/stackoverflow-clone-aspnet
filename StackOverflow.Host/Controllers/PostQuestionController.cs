@@ -1,6 +1,7 @@
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using StackOverflow.StackOverflow.Application.DTOs.Question;
 using StackOverflow.StackOverflow.Application.Features.Questions.PostQuestion.Command.CreateQuestionCommand;
 
 namespace StackOverflow.StackOverflow.Host.Controller;
@@ -17,11 +18,18 @@ public class PostQuesitonController : ControllerBase
     }
 
     [HttpPost]
-    public async Task<IActionResult> PostQuestionAsync([FromBody] CreateQuestionCommand command)
+    public async Task<IActionResult> PostQuestionAsync([FromBody] PostQuestionDto dto)
     {
         var userProfileId = Guid.Parse(User.FindFirst("UserProfileId")!.Value);
-        var commandWithUser = command with { UserProfileId = userProfileId };
-        var result = await _mediator.Send(commandWithUser);
+        var command = new CreateQuestionCommand
+        (
+            dto.Title,
+            dto.Description,
+            userProfileId,
+            dto.TagsNames
+        );
+
+        var result = await _mediator.Send(command);
         if (result.IsError)
         {
             return BadRequest(result.Errors);

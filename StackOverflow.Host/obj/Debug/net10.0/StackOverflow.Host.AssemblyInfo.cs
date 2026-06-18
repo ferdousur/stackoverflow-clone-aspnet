@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StackOverflow.Host")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+120d6259976c1a4d47ae7d3b797f0cebd81f6db6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+85d52d8eac94ece365741e923cc0f47bab07d641")]
 [assembly: System.Reflection.AssemblyProductAttribute("StackOverflow.Host")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StackOverflow.Host")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
