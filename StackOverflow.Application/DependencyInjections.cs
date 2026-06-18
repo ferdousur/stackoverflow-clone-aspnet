@@ -19,7 +19,7 @@ public static class DependencyInjections
             cfg.RegisterServicesFromAssembly(typeof(IUserService).Assembly);
             cfg.RegisterServicesFromAssembly(typeof(CreateQuestionCommand).Assembly);
             cfg.RegisterServicesFromAssembly(typeof(CreateAnswerCommand).Assembly);
-            cfg.RegisterServicesFromAssembly(typeof(AnswerAcceptedCommand).Assembly);
+            cfg.RegisterServicesFromAssembly(typeof(ToggleAnswerAcceptanceCommand).Assembly);
             cfg.RegisterServicesFromAssembly(typeof(AnswerUpVoteCommand).Assembly);
             cfg.RegisterServicesFromAssembly(typeof(AnswerDownVoteCommand).Assembly);
             cfg.RegisterServicesFromAssembly(typeof(QuestionUpVoteCommand).Assembly);

@@ -59,9 +59,20 @@ public class Repository<T> : IRepository<T> where T : class
 
         return existingEntity;
     }
+
     public async Task<T?> GetByConditionAsync(Expression<Func<T, bool>> predicate)
     {
         return await _dbSet.AsNoTracking().FirstOrDefaultAsync(predicate);
+    }
+
+    public async Task<T?> FilterByQuestionTagAsync(Expression<Func<T, bool>> predicate)
+    {
+        return await _dbSet.AsNoTracking().FirstOrDefaultAsync(predicate);
+    }
+
+    public IQueryable<T> AsQueryable()
+    {
+        return _dbSet.AsNoTracking();
     }
 }
 

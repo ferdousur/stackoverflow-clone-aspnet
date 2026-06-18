@@ -1,7 +1,8 @@
 
 namespace StackOverflow.StackOverflow.Application.DTOs.Answer;
 
-public record AcceptAnswerResponseDto(
+public record ToggleAnswerAcceptanceDto(
+    string MarkAs,
     Guid QuestionId,
     Guid AnswerId
 );

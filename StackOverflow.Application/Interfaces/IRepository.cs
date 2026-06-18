@@ -14,4 +14,5 @@ public interface IRepository<T>
     Task<T?> GetByIdAsync(Guid id);
     Task<T> UpdateAsync(Guid id, T entity);
     Task<T?> GetByConditionAsync(Expression<Func<T, bool>> predicate);
+    IQueryable<T> AsQueryable();
 }
