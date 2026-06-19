@@ -35,6 +35,7 @@ public class CreateAnswerHandler : ICommandHandler<CreateAnswerCommand, ErrorOr<
             UserProfileId = request.UserProfileId,
             AnswerContent = request.AnswerContent,
             IsAccepted = false,
+            CreatedAt = DateTime.UtcNow
         };
         await _answerRepository.CreateAsync(answer);
         await _answerRepository.SaveChangesAsync();

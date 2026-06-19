@@ -25,6 +25,8 @@ public static class DependencyInjections
 
         services.AddScoped<IUserService, UserService>();
         services.AddScoped(typeof(IRepository<>), typeof(Repository<>));
+        services.AddScoped<IQuestionRepository, QuestionRepository>();
+
 
         return services;
     }

@@ -6,6 +6,7 @@ using Microsoft.Extensions.DependencyInjection;
 using StackOverflow.StackOverflow.Application.Features.Answers.AnswerVotes.Command;
 using StackOverflow.StackOverflow.Application.Features.Answers.AnswerVotes.Command.AnswerUpVote;
 using StackOverflow.StackOverflow.Application.Features.Questions.QuestionVotes.Command;
+using StackOverflow.StackOverflow.Application.Features.Questions.Query.PostQuestion;
 
 
 namespace StackOverflow.StackOverflow.Application;
@@ -24,10 +25,8 @@ public static class DependencyInjections
             cfg.RegisterServicesFromAssembly(typeof(AnswerDownVoteCommand).Assembly);
             cfg.RegisterServicesFromAssembly(typeof(QuestionUpVoteCommand).Assembly);
             cfg.RegisterServicesFromAssembly(typeof(QuestionDownVoteCommand).Assembly);
-
-
-
-
+            cfg.RegisterServicesFromAssembly(typeof(GetQuestionQuery).Assembly);
+            cfg.RegisterServicesFromAssembly(typeof(GetQuestionDetailQuery).Assembly);
         });
         return services;
     }

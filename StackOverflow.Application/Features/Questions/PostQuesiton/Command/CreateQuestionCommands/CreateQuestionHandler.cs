@@ -41,7 +41,8 @@ public class CreateQuestionCommandHandler : ICommandHandler<CreateQuestionComman
             UserProfileId = request.UserProfileId,
             Title = request.Title,
             Description = request.Description,
-            QuestionTags = questionTags
+            QuestionTags = questionTags,
+            CreatedAt = DateTime.UtcNow
         };
         var tagNames = questionTags.Select(qt => qt.Tag.TagName).ToList();
 
