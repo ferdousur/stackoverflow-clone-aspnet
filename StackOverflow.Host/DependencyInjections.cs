@@ -3,6 +3,7 @@ using System.Text;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi;
+using Serilog;
 
 namespace StackOverflow.StackOverflow.Host;
 
@@ -49,7 +50,7 @@ public static class DependencyInjections
                 [new OpenApiSecuritySchemeReference("Bearer", document)] = [],
             });
         });
-        services.AddHttpContextAccessor();
+        // services.AddHttpContextAccessor();
         return services;
     }
 }

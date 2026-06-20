@@ -1,4 +1,5 @@
 using Microsoft.AspNetCore.Identity;
+using Serilog;
 using StackOverflow.StackOverflow.Application;
 using StackOverflow.StackOverflow.Application.Constants;
 using StackOverflow.StackOverflow.Host;
@@ -12,6 +13,12 @@ builder.Services.AddInfrastructure(builder.Configuration);
 builder.Services.AddHost(builder.Configuration);
 builder.Services.AddApplication();
 
+builder.Host.UseSerilog((context, config) =>
+{
+    config
+        .WriteTo.Console()
+        .WriteTo.Seq(context.Configuration["Serilog:SeqUrl"]!);
+});
 
 
 var app = builder.Build();

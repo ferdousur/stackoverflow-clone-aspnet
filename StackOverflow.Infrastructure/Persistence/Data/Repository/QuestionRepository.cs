@@ -19,7 +19,8 @@ public class QuestionRepository : IQuestionRepository
 
         //filter by tag
         if (!string.IsNullOrEmpty(tagName))
-            query = query.Where(q => q.QuestionTags.Any(qt => qt.Tag.TagName == tagName));
+            query = query.Where(q => q.QuestionTags.Any(qt => qt.Tag.TagName == tagName))
+                    .OrderByDescending(x => x.CreatedAt);
 
         var dtoQuery = query.Select(q => new QuestionListDto(
             q.Id,
@@ -43,7 +44,8 @@ public class QuestionRepository : IQuestionRepository
     {
         IQueryable<Question> query = _context.Questions
                                     .AsNoTracking()
-                                    .Where(q => q.Id == questionId);
+                                    .Where(q => q.Id == questionId)
+                                    .OrderByDescending(x => x.CreatedAt);
         var dtoQuery = query.Select(q => new QuestionDetailDto(
             q.Id,
             q.Title,
