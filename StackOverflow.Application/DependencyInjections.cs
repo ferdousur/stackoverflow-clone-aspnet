@@ -7,6 +7,7 @@ using StackOverflow.StackOverflow.Application.Features.Answers.AnswerVotes.Comma
 using StackOverflow.StackOverflow.Application.Features.Answers.AnswerVotes.Command.AnswerUpVote;
 using StackOverflow.StackOverflow.Application.Features.Questions.QuestionVotes.Command;
 using StackOverflow.StackOverflow.Application.Features.Questions.Query.PostQuestion;
+using StackOverflow.StackOverflow.Application.Cores.Behaviors;
 
 
 namespace StackOverflow.StackOverflow.Application;
@@ -27,6 +28,7 @@ public static class DependencyInjections
             cfg.RegisterServicesFromAssembly(typeof(QuestionDownVoteCommand).Assembly);
             cfg.RegisterServicesFromAssembly(typeof(GetQuestionQuery).Assembly);
             cfg.RegisterServicesFromAssembly(typeof(GetQuestionDetailQuery).Assembly);
+            cfg.AddOpenBehavior(typeof(ValidationBehavior<,>));
         });
         return services;
     }

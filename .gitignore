@@ -9,6 +9,7 @@ obj/
 
 # Environment & secrets
 appsettings.Development.json
+appsettings.json
 *.env
 
 # Rider/JetBrains
