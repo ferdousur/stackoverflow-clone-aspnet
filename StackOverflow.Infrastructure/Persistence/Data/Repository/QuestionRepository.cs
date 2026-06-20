@@ -31,7 +31,8 @@ public class QuestionRepository : IQuestionRepository
             q.Answers.Count,
             q.QuestionVotes.Count(v => v.UpVote) - q.QuestionVotes.Count(v => v.DownVote),
             q.QuestionTags.Select(qt => qt.Tag.TagName).ToList(),
-            q.CreatedAt
+            q.CreatedAt,
+            0
         ));
 
         return await dtoQuery.ToPagedResultAsync(paginationParams.PageNumber, paginationParams.PageSize);
@@ -61,7 +62,8 @@ public class QuestionRepository : IQuestionRepository
                     a.IsAccepted,
                     a.AnswerVotes.Count(v => v.UpVote) - a.AnswerVotes.Count(v => v.DownVote),
                     a.CreatedAt
-                )).ToList()
+                )).ToList(),
+                0
         ));
 
         return await dtoQuery.FirstOrDefaultAsync();

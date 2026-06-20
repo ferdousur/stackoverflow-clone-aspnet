@@ -8,5 +8,6 @@ public record QuestionListDto(
     int AnswerCount,
     int VoteCount,
     IList<string> Tags,
-    DateTime CreatedAt
+    DateTime CreatedAt,
+    int ViewCount
 );

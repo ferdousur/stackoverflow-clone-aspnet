@@ -11,11 +11,13 @@ public class CreateQuestionCommandHandler : ICommandHandler<CreateQuestionComman
 {
     private readonly IRepository<Question> _repository;
     private readonly IRepository<Tag> _tagRepository;
+    private readonly ICacheService _cacheService;
 
-    public CreateQuestionCommandHandler(IRepository<Question> repository, IRepository<Tag> tagRepository)
+    public CreateQuestionCommandHandler(IRepository<Question> repository, IRepository<Tag> tagRepository, ICacheService cacheService)
     {
         _repository = repository;
         _tagRepository = tagRepository;
+        _cacheService = cacheService;
     }
 
     public async Task<ErrorOr<PostQuestionDto>> Handle(CreateQuestionCommand request, CancellationToken cancellationToken)
@@ -49,6 +51,7 @@ public class CreateQuestionCommandHandler : ICommandHandler<CreateQuestionComman
 
         await _repository.CreateAsync(question);
         await _repository.SaveChangesAsync();
+        await _cacheService.RemoveAsync("questions:list:page1");
 
         return new PostQuestionDto(
             question.Title,
