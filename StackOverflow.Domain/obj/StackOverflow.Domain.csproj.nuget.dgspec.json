@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\StackOverflow.Domain.csproj": {}
+    "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\StackOverflow.Domain.csproj": {}
   },
   "projects": {
-    "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\StackOverflow.Domain.csproj": {
+    "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\StackOverflow.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\StackOverflow.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\StackOverflow.Domain.csproj",
         "projectName": "StackOverflow.Domain",
-        "projectPath": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\StackOverflow.Domain.csproj",
-        "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\User\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\obj\\",
+        "projectPath": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\StackOverflow.Domain.csproj",
+        "packagesPath": "C:\\Users\\mdfer\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\mdfer\\OneDrive\\Documents\\dotnet\\ServerCampt Batch-3\\StackOverflow\\StackOverflow.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\mdfer\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -59,7 +59,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
